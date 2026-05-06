@@ -1,12 +1,11 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { GameGridComponent } from './components/game-grid/game-grid.component';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.html',
-  styleUrl: './app.css'
+  imports: [GameGridComponent],
+  template: `<app-game-grid></app-game-grid>`,
+  styles: []
 })
 export class App {
-  protected readonly title = signal('HideSeekUI');
 }
